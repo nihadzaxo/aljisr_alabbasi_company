@@ -1,0 +1,6 @@
+Readex Pro: Copyright 2019 The Readex Pro Project Authors (https://github.com/ThomasJockin/readexpro)
+Manrope: Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+Bricolage Grotesque: Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+
+These fonts are licensed under the SIL Open Font License, Version 1.1.
+The full text is in OFL-NotoSansArabic.txt and at https://scripts.sil.org/OFL
